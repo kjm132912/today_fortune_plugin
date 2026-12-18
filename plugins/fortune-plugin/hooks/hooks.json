@@ -1,0 +1,17 @@
+{
+  "description": "fortune-plugin: 카카오톡 전송 직전 길이·양식·금지어 검사",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__.*PlayMCP.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PLUGIN_ROOT}/hooks/validate_fortune.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

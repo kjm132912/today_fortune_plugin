@@ -1,0 +1,11 @@
+{
+  "name": "fortune-plugin",
+  "version": "0.1.0",
+  "description": "「오늘의 운세」 → 별자리·띠·MBTI·행운 요소 생성 + 카카오톡 나챗방 전송 (오락용, Python 3 필요)",
+  "author": {
+    "name": "kjm132912"
+  },
+  "homepage": "https://github.com/kjm132912/today_fortune_plugin",
+  "repository": "https://github.com/kjm132912/today_fortune_plugin",
+  "license": "MIT"
+}

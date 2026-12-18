@@ -1,0 +1,14 @@
+{
+  "name": "fortune-plugin",
+  "description": "오늘의 운세(별자리·띠·MBTI·행운 요소)를 만들어 카카오톡 나와의 채팅으로 보내는 fortune-plugin",
+  "owner": {
+    "name": "kjm132912"
+  },
+  "plugins": [
+    {
+      "name": "fortune-plugin",
+      "description": "「오늘의 운세」 → Claude 생성 운세 + 터미널 출력 + 카카오톡 나챗방 전송 (오락용)",
+      "source": "./plugins/fortune-plugin"
+    }
+  ]
+}
